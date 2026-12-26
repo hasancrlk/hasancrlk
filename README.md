@@ -27,17 +27,17 @@ Siber güvenlik geçmişim sayesinde geliştirdiğim her yazılımda güvenli ya
 📝 Proje yazılarım: **[hasancrlk.github.io](https://hasancrlk.github.io)**
 
 #### 🚀 Deneyim
-- **Full-Stack Geliştirici · Kafe işletmesi (ticari proje)** · 08/2026 – 12/2026<br/>İki kişilik ekiple işletmenin dijital dönüşümünü üstlendim: yayındaki müşteri mobil uygulaması, sipariş ve ödeme altyapısı. Satış, stok, kampanya ve raporlamayı tek yerden yöneten ERP ile kasa uygulamasını geliştirdim. Online ödeme, e-Arşiv fatura ve yemek siparişi platformu entegrasyonlarını kurdum, güvenlik sertleştirmesi yaptım.
+- **Full-Stack Geliştirici · Kafe işletmesi (ticari proje)** · 08/2026 – 12/2026<br/>İki kişilik ekiple işletmenin müşteri mobil uygulamasını, ERP sistemini ve kasa uygulamasını geliştirdim; ödeme ve fatura entegrasyonlarını kurdum.
 - **Siber Güvenlik ve Adli Bilişim Stajyeri · EMT Cyber** · 08/2026 – 09/2026<br/>Mentör gözetiminde portfolyo sitemde yazıları bulunan yedi aracı geliştirdim. MSAB XRY ve XAMN ile mobil cihaz imajı alma, veri analizi ve delil raporlama eğitimini tamamlayıp sertifika aldım. QRadar SIEM üzerinde Log4Shell (CVE-2021-44228) için retrospektif analiz raporu yazdım.
 - **Yarı Finalist · Türkiye Siber Vatan Programı (Batı Karadeniz Kalkınma Ajansı)** · 11/2025 – 06/2026<br/>Seçme sınavıyla girdiğim programda 7 ay boyunca Linux, ağ güvenliği ve sızma testi eğitimi aldım; CTF yarışmalarında yarı finale yükseldim.
 - **Yazılım ve Görüntü İşleme Ekibi · MEKATEK Topluluğu İHA Takımı** · 2022 – 2024<br/>Python, OpenCV ve YOLO ile gerçek zamanlı nesne tespiti ve hedef takibi geliştirdim; veri hazırlama, model eğitimi ve saha testlerinde görev aldım.
 
 #### 📂 Öne Çıkan Projeler
-- **Kafe işletmesi için dijital altyapı** (Ticari proje · kapalı kaynak): İki kişilik ekiple sıfırdan kurduğumuz sistem: App Store ve Google Play'de yayında olan müşteri uygulaması, ERP ve takip sistemi, kasa uygulaması, online ödeme ve e-Arşiv entegrasyonları.
-- **Haber portalı** (Müşteri projesi · kapalı kaynak): Manşet, kategori, köşe yazarları, arama ve RSS içeren haber sitesi; iki adımlı doğrulamalı yazı yönetim paneli.
+- **Kafe işletmesi için dijital altyapı** (Ticari proje · kapalı kaynak): İki kişilik ekiple sıfırdan kurduğumuz sistem: müşteri mobil uygulaması, ERP ve kasa uygulaması.
+- **Haber portalı** (Müşteri projesi · kapalı kaynak): Manşet, kategori, köşe yazarları, arama ve yönetim paneli olan haber sitesi.
 - **Adli Medya Analiz Aracı** (Masaüstü uygulaması): Yapay zekâyla ya da düzenleme araçlarıyla değiştirilmiş görüntü, ses ve videoyu tespit edip adli rapor üreten uygulama.
-- **Görüntü Sahteciliği Tespit Aracı ve HCFusion** (Bilgisayar Mühendisliği Proje Tasarımı · sürüyor): Gerçek fotoğraflarda yapay zekâ ya da düzenleme araçlarıyla yapılan içerik değişikliklerini tespit eden adli bilişim aracı. Hazır eğitilmiş tespit modellerini, kendi eğittiğim füzyon modeli HCFusion ile birleştiriyor.
-- **Duyar: Ev Seslerini Tanıyan Cihaz** (Gömülü Sistemler dersi projesi): İşitme engelliler için kapı tıklaması, kapı zili ve bebek ağlamasını tanıyıp telefona bildirim gönderen cihaz. Ses, ESP32-S3 üzerinde çalışan modelle cihazın içinde tanınıyor; sonuçlar MQTT ile panele aktarılıyor.
+- **Görüntü Sahteciliği Tespit Aracı ve HCFusion** (Bilgisayar Mühendisliği Proje Tasarımı · sürüyor): Gerçek fotoğraflarda yapay zekâ ya da düzenleme araçlarıyla yapılan içerik değişikliklerini tespit eden adli bilişim aracı. Kendi eğittiğim HCFusion modelini kullanıyor.
+- **Duyar: Ev Seslerini Tanıyan Cihaz** (Gömülü Sistemler dersi projesi): İşitme engelliler için kapı tıklaması, kapı zili ve bebek ağlamasını tanıyıp telefona bildirim gönderen cihaz.
 
 #### 🎓 Eğitim ve Sertifikalar
 - **Bilgisayar Mühendisliği (Lisans) · Düzce Üniversitesi** · 09/2023 – 06/2027 (beklenen)
@@ -61,17 +61,17 @@ My security background means I apply secure development principles to everything
 📝 Project write-ups: **[hasancrlk.github.io/en](https://hasancrlk.github.io/en/)**
 
 #### 🚀 Experience
-- **Full-Stack Developer · Café business (commercial project)** · 08/2026 – 12/2026<br/>Led the digital transformation of the business in a team of two: the live customer mobile app and its ordering and payment infrastructure. Built the ERP that manages sales, stock, campaigns and reporting in one place, along with the point-of-sale app. Integrated online payment, e-Archive invoicing and food delivery platforms, and carried out security hardening.
+- **Full-Stack Developer · Café business (commercial project)** · 08/2026 – 12/2026<br/>In a team of two, built the customer mobile app, the ERP and the point-of-sale app, and set up the payment and invoicing integrations.
 - **Cybersecurity and Digital Forensics Intern · EMT Cyber** · 08/2026 – 09/2026<br/>Built, under a mentor, the seven tools written up on my portfolio site. Completed training and certification in mobile device imaging, data analysis and evidence reporting with MSAB XRY and XAMN. Wrote a retrospective Log4Shell (CVE-2021-44228) analysis report on QRadar SIEM.
 - **Semi-finalist · Türkiye Siber Vatan Program (Western Black Sea Development Agency)** · 11/2025 – 06/2026<br/>Selected by entrance exam; completed 7 months of training in Linux, network security and penetration testing, and reached the semi-finals in the program's CTF competitions.
 - **Software and Computer Vision Team · MEKATEK Community UAV Team** · 2022 – 2024<br/>Developed real-time object detection and target tracking with Python, OpenCV and YOLO; worked on data preparation, model training and field tests.
 
 #### 📂 Featured Projects
-- **Digital infrastructure for a café business** (Commercial project · closed source): A system built from scratch by a team of two: a customer app live on the App Store and Google Play, an ERP and tracking system, a point-of-sale app, and online payment and e-invoice integrations.
-- **News portal** (Client project · closed source): News site with headlines, categories, columnists, search and RSS, plus an editorial panel protected by two-step verification.
+- **Digital infrastructure for a café business** (Commercial project · closed source): A system built from scratch by a team of two: a customer mobile app, an ERP and a point-of-sale app.
+- **News portal** (Client project · closed source): News site with headlines, categories, columnists, search and an editorial panel.
 - **Forensic Media Analysis Tool** (Desktop application): Detects images, audio and video altered with AI or editing tools and produces a forensic report.
-- **Image Forgery Detection Tool and HCFusion** (Computer Engineering Project Design · ongoing): A digital forensics tool that detects content changes made to real photographs with AI or editing software. It combines pre-trained detection models with HCFusion, a fusion model I trained myself.
-- **Duyar: A Device That Recognises Household Sounds** (Embedded Systems course project): Recognises door knocks, doorbells and a crying baby for people with hearing loss and notifies their phone. The model runs on the ESP32-S3 itself, and results are sent to a dashboard over MQTT.
+- **Image Forgery Detection Tool and HCFusion** (Computer Engineering Project Design · ongoing): A digital forensics tool that detects content changes made to real photographs with AI or editing software. It uses HCFusion, a model I trained myself.
+- **Duyar: A Device That Recognises Household Sounds** (Embedded Systems course project): Recognises door knocks, doorbells and a crying baby for people with hearing loss and notifies their phone.
 
 #### 🎓 Education and Certifications
 - **BSc Computer Engineering · Düzce University** · 09/2023 – 06/2027 (expected)
